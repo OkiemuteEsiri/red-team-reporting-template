@@ -1,0 +1,35 @@
+{
+  "critical_high_unclosed": 1,
+  "findings": [
+    {
+      "evidence": "EV-01",
+      "id": "F-001",
+      "owner": "team-a",
+      "reason": "Independent later retest passed.",
+      "severity": "high",
+      "status": "verified_closed",
+      "title": "Synthetic access review gap"
+    },
+    {
+      "evidence": "EV-02",
+      "id": "F-002",
+      "owner": "team-b",
+      "reason": "Independent passing retest is missing.",
+      "severity": "critical",
+      "status": "pending_retest",
+      "title": "Missing exercise telemetry"
+    },
+    {
+      "evidence": "EV-03",
+      "id": "F-003",
+      "owner": "team-c",
+      "reason": "Documented exception; review on expiry.",
+      "severity": "medium",
+      "status": "accepted_not_closed",
+      "title": "Legacy lab exception"
+    }
+  ],
+  "mode": "synthetic-offline",
+  "total": 3,
+  "verified_closed": 1
+}

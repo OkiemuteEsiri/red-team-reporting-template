@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "id": "F-001",
+      "title": "Synthetic access review gap",
+      "severity": "high",
+      "owner": "team-a",
+      "evidence_id": "EV-01",
+      "state": "fix_claimed",
+      "fixed_at": "2027-01-03T09:00:00Z",
+      "retest": {
+        "result": "pass",
+        "at": "2027-01-04T10:00:00Z",
+        "tester": "independent-review",
+        "evidence_id": "EV-11"
+      },
+      "accepted_ref": null
+    },
+    {
+      "id": "F-002",
+      "title": "Missing exercise telemetry",
+      "severity": "critical",
+      "owner": "team-b",
+      "evidence_id": "EV-02",
+      "state": "fix_claimed",
+      "fixed_at": "2027-01-03T09:00:00Z",
+      "retest": null,
+      "accepted_ref": null
+    },
+    {
+      "id": "F-003",
+      "title": "Legacy lab exception",
+      "severity": "medium",
+      "owner": "team-c",
+      "evidence_id": "EV-03",
+      "state": "risk_accepted",
+      "fixed_at": null,
+      "retest": null,
+      "accepted_ref": "RA-003"
+    }
+  ]
+}
